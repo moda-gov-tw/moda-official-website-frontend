@@ -538,8 +538,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 資安署指出，經檢視相關技術情資，目前國際間雖尚未出現大規模實際入侵案例，亦未列入美國網路安全暨基礎設施安全局（CISA）已知遭利用漏洞清單（KEV），惟國外資安研究團隊已公開概念驗證展示，顯示即使在預設安裝環境下仍可能遭到利用，具有高度迫切修補需求。本署在掌握該重大弱點資訊後，已透過資安警訊通報機制通知各相關單位，請各機關密切注意微軟官方發布之更新指南，優先針對對外開放之網站伺服器進行清查與修補作業。</p>
 
 <p><br />
-資安署進一步說明，本次弱點存在於傳統ASP.NET執行階段動態編譯流程（Runtime Compilation Pipeline），屬於程式碼注入（Code Injection, CWE-94）缺陷。攻擊者首先傳送含有特殊編碼字元的HTTP URL路徑，當網站伺服器處理此路徑時，攻擊者傳送的內容將可能擴散到ASP.NET動態產生的原始碼，並對其進行編譯與執行，進而使攻擊者取得網站工作處理程序（w3wp.exe）的執行權限，恐造成敏感資料外洩、網站遭竄改，甚至成為滲透內部網路之跳板。本次受波及範圍涵蓋搭配傳統ASP.NET（.NET Framework）之Microsoft IIS環境（包含Windows Server2012至2025等版本）；至於採用ASP.NET Core、.NET Core2<br />
-及.NET 5以上版本之系統則不受影響。</p>
+資安署進一步說明，本次弱點存在於傳統ASP.NET執行階段動態編譯流程（Runtime Compilation Pipeline），屬於程式碼注入（Code Injection, CWE-94）缺陷。攻擊者首先傳送含有特殊編碼字元的HTTP URL路徑，當網站伺服器處理此路徑時，攻擊者傳送的內容將可能擴散到ASP.NET動態產生的原始碼，並對其進行編譯與執行，進而使攻擊者取得網站工作處理程序（w3wp.exe）的執行權限，恐造成敏感資料外洩、網站遭竄改，甚至成為滲透內部網路之跳板。本次受波及範圍涵蓋搭配傳統ASP.NET（.NET Framework）之Microsoft IIS環境（包含Windows Server2012至2025等版本）；至於採用ASP.NET Core、.NET Core2及.NET 5以上版本之系統則不受影響。</p>
 
 <p></p>
 
